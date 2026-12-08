@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Favorita | Recolha de Móveis e Esvaziamento de Casas</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1581578731548-c64695cc6952');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    min-height:700px;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 420px;
+    gap:40px;
+}
+
+.hero h1{
+    font-size:58px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.form-box{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+}
+
+.form-box h3{
+    color:#222;
+    margin-bottom:20px;
+}
+
+.form-box input,
+.form-box textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:12px;
+    border:1px solid #ddd;
+    border-radius:6px;
+}
+
+.form-box button{
+    width:100%;
+    border:none;
+    padding:14px;
+    background:#0d6efd;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    text-align:center;
+}
+
+.step-number{
+    width:60px;
+    height:60px;
+    background:#0d6efd;
+    color:white;
+    border-radius:50%;
+    margin:auto;
+    margin-bottom:15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.testimonials{
+    background:#f7f7f7;
+}
+
+footer{
+    background:#111;
+    color:white;
+    padding:50px 8%;
+}
+
+@media(max-width:900px){
+
+.hero-content{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.steps{
+grid-template-columns:1fr;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Favorita</div>
+
+<nav>
+<a href="#">Início</a>
+<a href="#">Serviços</a>
+<a href="#">Avaliações</a>
+<a href="#">Contato</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<div class="hero-content">
+
+<div>
+
+<h1>
+Recolha de Móveis e
+Esvaziamento de Casas
+</h1>
+
+<p>
+Atendimento rápido, profissional e com orçamento gratuito.
+</p>
+
+<a class="btn" href="https://wa.me/5511999999999">
+Solicitar Orçamento
+</a>
+
+</div>
+
+<div class="form-box">
+
+<h3>Peça seu orçamento</h3>
+
+<input type="text" placeholder="Nome">
+
+<input type="tel" placeholder="Telefone">
+
+<input type="email" placeholder="E-mail">
+
+<textarea rows="5" placeholder="Descreva o serviço"></textarea>
+
+<button>Receber Orçamento</button>
+
+</div>
+
+</div>
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Nossos Serviços</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Recolha de Móveis</h3>
+<p>Remoção rápida de móveis usados.</p>
+</div>
+
+<div class="card">
+<h3>Esvaziamento de Casas</h3>
+<p>Desocupação completa de imóveis.</p>
+</div>
+
+<div class="card">
+<h3>Esvaziamento de Escritórios</h3>
+<p>Serviço para empresas e comércios.</p>
+</div>
+
+<div class="card">
+<h3>Limpeza Final</h3>
+<p>Imóvel pronto para venda ou locação.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Como Funciona</h2>
+
+<div class="steps">
+
+<div>
+<div class="step-number">1</div>
+<h3>Contato</h3>
+<p>Envie as informações do serviço.</p>
+</div>
+
+<div>
+<div class="step-number">2</div>
+<h3>Orçamento</h3>
+<p>Receba uma proposta rápida.</p>
+</div>
+
+<div>
+<div class="step-number">3</div>
+<h3>Execução</h3>
+<p>Equipe profissional no local.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section testimonials">
+
+<h2 class="section-title">O que dizem nossos clientes</h2>
+
+<div class="cards">
+
+<div class="card">
+★★★★★
+<p>Excelente atendimento.</p>
+</div>
+
+<div class="card">
+★★★★★
+<p>Muito rápidos e organizados.</p>
+</div>
+
+<div class="card">
+★★★★★
+<p>Serviço impecável.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Favorita</h2>
+
+<p>
+Especialistas em recolha de móveis e esvaziamento de imóveis.
+</p>
+
+<br>
+
+<p>WhatsApp: (11) 99999-9999</p>
+<p>contato@favorita.com</p>
+
+</footer>
+
+</body>
+</html>
